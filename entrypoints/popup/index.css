@@ -1,0 +1,13 @@
+body {
+    margin: 0;
+    width: 600px;
+}
+
+.start-btn {
+    padding: .5em 1.25em;
+    border-radius: 50px;
+    margin: auto;
+    align-self: center;
+    background-color: greenyellow;
+    cursor: pointer;
+}
